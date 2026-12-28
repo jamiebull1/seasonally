@@ -27,7 +27,7 @@ itemadapter==0.14.0
 itemloaders==1.5.0
 jmespath==1.1.0
 lxml==6.2.1
-packaging==23.0
+packaging==26.4
 parsel==1.7.0
 pep517==0.13.0
 pip-tools==6.12.1
